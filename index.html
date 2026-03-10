@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamagotchi Projekt</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+    <h1>Min Tamagotchi 67</h1>
+    <div id="game">
+
+        <div id="create-pet-form">
+        <label for="pet-select">Choose a pet:</label>
+
+        <select id="pet-select">
+        <option value="">Choose..</option>
+          <option value="shark">Shark</option>
+          <option value="fox">Fox</option>
+          <option value="monkey">Monkey</option>
+          <option value="dog">Dog</option>
+        </select><br>
+        <div></label>
+
+            <label for="pet-name">Choose your pet name:</label>
+            <br><br>
+            <input type="text" id="pet-name" placeholder="Pet name">
+            <br><br>
+            <button onclick="generateRandomName()">Random name</button>
+            <button id="generate-pet-btn">Generate</button>
+
+
+            <div class="activity-box">
+                <h2>Activity</h2>
+            
+            <p id="activity-status"> Active</p>
+            <button id="">Play</button>
+            <button id="Rest"></button>
+            <p class="placeholder">No avtivities</p>
+
+            </div>
+        <div>
+
+
+
+
+    <script src="index.js" defer></script>
+
+
+
+    </div>
+
+</body>
+</html>
