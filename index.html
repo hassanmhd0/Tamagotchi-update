@@ -1,56 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tamagotchi Projekt</title>
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tamagotchi Projekt</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
 </head>
 <body>
-    
-    <h1>Min Tamagotchi 67</h1>
-    <div id="game">
+  <h1>Min Tamagotchi 67</h1>
 
-        <div id="create-pet-form">
-        <label for="pet-select">Choose a pet:</label>
+  <div id="game">
+    <div id="create-pet-form">
+      <label for="pet-select">Välj djur:</label>
+      <select id="pet-select">
+        <option value="">Välj...</option>
+        <option value="shark">Haj</option>
+        <option value="fox">Räv</option>
+        <option value="monkey">Apa</option>
+        <option value="dog">Hund</option>
+      </select>
 
-        <select id="pet-select">
-        <option value="">Choose..</option>
-          <option value="shark">Shark</option>
-          <option value="fox">Fox</option>
-          <option value="monkey">Monkey</option>
-          <option value="dog">Dog</option>
-        </select><br>
-        <div></label>
+      <div class="pet-preview">
+      </div>
 
-            <label for="pet-name">Choose your pet name:</label>
-            <br><br>
-            <input type="text" id="pet-name" placeholder="Pet name">
-            <br><br>
-            <button onclick="generateRandomName()">Random name</button>
-            <button id="generate-pet-btn">Generate</button>
-
-
-            <div class="activity-box">
-                <h2>Activity</h2>
-            
-            <p id="activity-status"> Active</p>
-            <button id="">Play</button>
-            <button id="Rest"></button>
-            <p class="placeholder">No avtivities</p>
-
-            </div>
-        <div>
-
-
-
-
-    <script src="index.js" defer></script>
-
-
-
+      <div class="name-row">
+        <label for="pet-name">Namn på ditt husdjur:</label><br>
+        <input type="text" id="pet-name" placeholder="Husdjurets namn">
+        <button type="button" onclick="generateRandomName()">Slumpa namn</button>
+        <button type="button" id="generate-pet-btn">Skapa husdjur</button>
+      </div>
+      <img id="pet-image" class="pet-img" src="">
+      <p id="form-message" class="message"></p>
     </div>
 
+    <div id="pets-container">
+    </div>
+
+    <div class="activity-box">
+      <h2>Aktivitetshistorik</h2>
+      <textarea id="activity-log" rows="8" readonly></textarea>
+    </div>
+  </div>
 </body>
 </html>
