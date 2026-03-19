@@ -1,5 +1,5 @@
 body {
-    background-color: rgb(150, 239, 167);
+    background-color: rgb(141, 219, 167);
     font-size: large;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     min-height: 200vb;
@@ -88,4 +88,35 @@ button:hover {
 
 #generate-pet-btn:active {
     transform: scale(0.97);
+}
+
+#pet-image{
+    width: 120px;
+    height: auto;
+}
+
+#pet-display {
+    max-width: 120px;
+    height: auto;
+}
+
+#preview-image {
+    width: 120px;
+    height: auto;
+}
+
+img {
+    width: 120px;
+    height: auto;
+}
+
+#pet-card-image {
+    width: 120px;
+    height: auto;
+}
+
+#pets-container {
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
 }
